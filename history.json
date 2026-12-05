@@ -1521,7 +1521,7 @@
   "first_seen": "2026-10-19",
   "last_seen": "2026-12-04",
   "title": "SUUMO 揖保川町正條",
-  "removed": null
+  "removed": "2026-12-04"
  },
  "suumo-21145631": {
   "first_seen": "2026-10-19",
@@ -1982,7 +1982,7 @@
  "suumo-21974103": {
   "first_seen": "2026-10-20",
   "last_seen": "2026-12-04",
-  "title": "SUUMO 狭間が丘４",
+  "title": "SUUMO 三田市狭間が丘4丁目　テラスハウス",
   "removed": null
  },
  "suumo-75643827": {
@@ -2258,7 +2258,7 @@
  "suumo-21933633": {
   "first_seen": "2026-10-20",
   "last_seen": "2026-12-04",
-  "title": "SUUMO ゆりのき台１",
+  "title": "SUUMO 三田市ゆりのき台一丁目　一戸建",
   "removed": null
  },
  "suumo-20735399": {
@@ -2413,9 +2413,9 @@
  },
  "suumo-76944546": {
   "first_seen": "2026-10-20",
-  "last_seen": "2026-12-02",
+  "last_seen": "2026-12-04",
   "title": "SUUMO ゆりのき台２",
-  "removed": "2026-12-03"
+  "removed": null
  },
  "suumo-78138039": {
   "first_seen": "2026-10-20",
@@ -2991,19 +2991,19 @@
   "first_seen": "2026-11-20",
   "last_seen": "2026-12-04",
   "title": "SUUMO 乙原",
-  "removed": null
+  "removed": "2026-12-04"
  },
  "suumo-22234168": {
   "first_seen": "2026-11-20",
   "last_seen": "2026-12-04",
   "title": "SUUMO つつじが丘南３",
-  "removed": null
+  "removed": "2026-12-04"
  },
  "suumo-22234167": {
   "first_seen": "2026-11-20",
   "last_seen": "2026-12-04",
   "title": "SUUMO つつじが丘南１",
-  "removed": null
+  "removed": "2026-12-04"
  },
  "suumo-22065818": {
   "first_seen": "2026-11-22",
@@ -3171,6 +3171,12 @@
   "first_seen": "2026-12-03",
   "last_seen": "2026-12-04",
   "title": "SUUMO 対中町",
+  "removed": null
+ },
+ "suumo-22337034": {
+  "first_seen": "2026-12-04",
+  "last_seen": "2026-12-04",
+  "title": "SUUMO ゆりのき台１",
   "removed": null
  },
  "_baseline": {
