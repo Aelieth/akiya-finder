@@ -2577,7 +2577,7 @@
   "first_seen": "2026-10-28",
   "last_seen": "2026-12-08",
   "title": "SUUMO 龍野町富永",
-  "removed": null
+  "removed": "2026-12-08"
  },
  "ena-1040": {
   "first_seen": "2026-10-29",
@@ -3219,6 +3219,18 @@
   "first_seen": "2026-12-08",
   "last_seen": "2026-12-08",
   "title": "SUUMO つつじが丘南１",
+  "removed": null
+ },
+ "suumo-22372136": {
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "title": "SUUMO 揖保川町片島",
+  "removed": null
+ },
+ "suumo-22374032": {
+  "first_seen": "2026-12-08",
+  "last_seen": "2026-12-08",
+  "title": "SUUMO すずかけ台２",
   "removed": null
  },
  "_baseline": {
