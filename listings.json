@@ -9,19 +9,19 @@
   }
  ],
  "fx": {
-  "jpy_usd": 0.006199,
-  "date": "2026-12-13",
+  "jpy_usd": 0.006196,
+  "date": "2026-12-14",
   "source": "open.er-api.com"
  },
- "updated": "2026-12-13 02:59 CT",
+ "updated": "2026-12-14 03:18 CT",
  "sources": {
-  "Ena (kurashi.enalifebizsupport.jp, official city bank site)": 83,
+  "Ena (kurashi.enalifebizsupport.jp, official city bank site)": 82,
   "Hashimoto (city.hashimoto.lg.jp)": 40,
   "Tatsuno (city.tatsuno.lg.jp)": 35,
   "Sanda (sanda-portal.com, city-run さんだうぇるかむサイト)": 5,
-  "SUUMO 中古一戸建て (private)": 250,
+  "SUUMO 中古一戸建て (private)": 247,
   "SUUMO 土地・古家付き (private)": 2,
-  "dedupe": "9 private listings merged into city-bank entries"
+  "dedupe": "8 private listings merged into city-bank entries"
  },
  "errors": [],
  "listings": [
@@ -63,7 +63,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": true
   },
   {
@@ -104,7 +104,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -116,7 +116,7 @@
    "price_text": "売却　100万円",
    "price_yen": 1000000,
    "rent": false,
-   "status": "内覧受付中",
+   "status": "内覧受付中（順番待ち）",
    "notes": "・ほぼ片づけ済みの物件で、現状渡しとなります。残置家具は、契約後元の所有者が片付けます。\n・宅地前の前面道路から先が広く開けた場所に建つ木造住宅です。\n・建物は経年劣化による傷みはあるものの、よく管理されています。屋根に太陽光パネルが設置されていて、売電はしておらず浄化槽のブロアー電源に利用されていたようです。\n・内部は目立った痛みは見受けられません。設備は新しいものに交換を考えても良いかと思います。洗濯機置き場は外部にあります。\n※契約希望の場合、事前に地域面談（地域生活説明会）があります。\n※土砂災害警戒区域等：イエローゾーン　　　　※洪水想定区域　L1.L2　：指定なし",
    "farmland": false,
    "photo": "https://kurashi.enalifebizsupport.jp/wp-content/uploads/2026/11/b1e1a8da2517c322bfc3681e9db5c80c.jpg",
@@ -145,7 +145,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -186,7 +186,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -227,7 +227,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -268,7 +268,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -309,7 +309,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -350,7 +350,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -391,7 +391,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -432,7 +432,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -473,7 +473,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -514,7 +514,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -555,7 +555,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -596,7 +596,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -637,7 +637,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -678,7 +678,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -719,7 +719,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -760,7 +760,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -801,7 +801,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -842,7 +842,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -885,50 +885,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
-   "new": false
-  },
-  {
-   "id": "ena-977",
-   "city": "Ena",
-   "source_url": "https://kurashi.enalifebizsupport.jp/akiyabank/977/",
-   "title": "恵那市 No.977 山岡町",
-   "address": "岐阜県恵那市山岡町",
-   "price_text": "売却　100万円",
-   "price_yen": 1000000,
-   "rent": false,
-   "status": "内覧受付停止中（交渉中）",
-   "notes": "・家財は多少残ってありますが、ほぼ片付け済みです。別棟倉庫には農具などがあります。\n・山岡町南東部の山間の数戸の集落にあり、自宅周辺の田畑は耕作されているようです。\n・建物の状態は母屋の屋根は古い瓦葺き屋根は重さでゆがんだ状態、北側の庇は支え棒で補強された状況です。室内は床の沈み込みや鴨居の下がりなどがあります。設備では機器類は古く傷みなどもあり動作未確認ですが利用できないと思います。\n・建物内外共に大幅な修繕が必要で改修費用がかかりそうです。\n・敷地は地籍調査完了により境界確定済み、土砂災害および洪水想定とも指定の無い地域の指定です。\n※土砂災害警戒区域等：　指定なし　　　　　　※洪水想定区域　L1.L2：指定なし",
-   "farmland": true,
-   "photo": "https://kurashi.enalifebizsupport.jp/wp-content/uploads/2026/03/62c3a7212b9a42f04cc75036eb511e8b.jpg",
-   "pdf_src": "https://kurashi.enalifebizsupport.jp/wp-content/uploads/2026/03/82db932e7b0a88b0fc1a54a163f0fb4e.pdf",
-   "pdf": "pdf/ena-977-info.pdf",
-   "format": "HTML detail page + PDF card + JPG photos",
-   "landmark": "恵那駅",
-   "land_m2": 545.02,
-   "building_m2": 158.91,
-   "farmland_note": "付属農地等              有                無       田4筆7030㎡畑4筆678㎡山林4筆11699原野1筆4198㎡雑1筆135㎡他",
-   "extra_land_m2": 12041.0,
-   "source": "city",
-   "listing_type": "akiya",
-   "source_name": "Ena city bank",
-   "lat": 35.354023999999995,
-   "lng": 137.35516299999998,
-   "geo_approx": true,
-   "geo_level": "town",
-   "address_level": "town",
-   "maps_query": "岐阜県恵那市山岡町",
-   "approx_note": "No street address listed — approx: 山岡町 (near 恵那駅)",
-   "land_tsubo": 164.9,
-   "total_land_m2": 12586.02,
-   "total_land_tsubo": 3807.3,
-   "match": true,
-   "near_match": false,
-   "has_extra_land": true,
-   "preferred": false,
-   "preferred_area": null,
-   "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -969,7 +926,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -1010,7 +967,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -1051,7 +1008,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -1092,7 +1049,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -1135,7 +1092,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -1178,7 +1135,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -1219,7 +1176,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -1262,7 +1219,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -1303,7 +1260,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -1346,7 +1303,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -1395,7 +1352,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -1436,7 +1393,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -1477,7 +1434,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -1520,7 +1477,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -1561,7 +1518,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -1602,7 +1559,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -1645,7 +1602,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -1687,7 +1644,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -1737,7 +1694,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -1780,7 +1737,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -1821,7 +1778,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -1862,7 +1819,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -1905,7 +1862,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -1946,7 +1903,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -1987,7 +1944,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -2028,7 +1985,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -2071,7 +2028,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -2112,7 +2069,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -2155,7 +2112,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -2196,7 +2153,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -2239,7 +2196,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -2288,7 +2245,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -2329,7 +2286,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -2370,7 +2327,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -2411,7 +2368,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -2452,7 +2409,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -2493,7 +2450,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -2534,7 +2491,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -2576,7 +2533,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -2617,7 +2574,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -2658,7 +2615,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -2699,7 +2656,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -2739,7 +2696,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -2779,7 +2736,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -2820,7 +2777,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -2861,7 +2818,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -2902,7 +2859,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -2943,7 +2900,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -2984,7 +2941,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -3025,7 +2982,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -3066,7 +3023,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -3107,7 +3064,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -3148,7 +3105,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -3189,7 +3146,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -3230,7 +3187,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -3271,7 +3228,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -3312,7 +3269,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -3353,7 +3310,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -3394,7 +3351,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -3435,7 +3392,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -3476,7 +3433,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -3520,7 +3477,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": true
   },
   {
@@ -3562,7 +3519,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -3604,7 +3561,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-11",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -3646,7 +3603,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -3688,7 +3645,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -3730,7 +3687,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -3772,7 +3729,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -3814,7 +3771,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -3856,7 +3813,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -3898,7 +3855,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -3940,7 +3897,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -3982,7 +3939,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -4024,7 +3981,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -4068,7 +4025,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -4110,7 +4067,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -4152,7 +4109,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -4194,7 +4151,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -4236,7 +4193,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -4278,7 +4235,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -4320,7 +4277,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -4362,7 +4319,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -4404,7 +4361,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -4446,7 +4403,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -4488,7 +4445,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -4530,7 +4487,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -4572,7 +4529,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -4614,7 +4571,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -4656,7 +4613,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -4664,7 +4621,7 @@
    "city": "Hashimoto",
    "source_url": "https://www.city.hashimoto.lg.jp/guide/kensetsubu/kentikujutaku/jutakusisaku/akiya/akiyabank_bukkenjyouhou/02baibai.html#100",
    "title": "橋本市 No.100 城山台",
-   "address": "和歌山県橋本市城山台２",
+   "address": "和歌山県橋本市城山台",
    "price_text": "8,800,000円",
    "price_yen": 8800000,
    "instagram": "https://www.instagram.com/p/C9jjJNdSiZ8/",
@@ -4682,20 +4639,13 @@
    "source": "city",
    "listing_type": "akiya",
    "source_name": "Hashimoto city bank",
-   "also_on": [
-    {
-     "name": "SUUMO",
-     "url": "https://suumo.jp/chukoikkodate/wakayama/sc_hashimoto/nc_20754689/",
-     "address": "和歌山県橋本市城山台２"
-    }
-   ],
-   "address_private": "和歌山県橋本市城山台２",
-   "lat": 34.347017,
-   "lng": 135.61267700000002,
+   "lat": 34.344010999999995,
+   "lng": 135.61576000000002,
    "geo_approx": true,
    "geo_level": "town",
-   "address_level": "full",
-   "maps_query": "和歌山県橋本市城山台２",
+   "address_level": "town",
+   "maps_query": "和歌山県橋本市城山台",
+   "approx_note": "No street address listed — approx: 城山台",
    "land_tsubo": 56.3,
    "total_land_m2": 186.16,
    "total_land_tsubo": 56.3,
@@ -4705,7 +4655,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -4747,7 +4697,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -4789,7 +4739,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -4831,7 +4781,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -4873,7 +4823,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -4915,7 +4865,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -4957,7 +4907,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -4999,7 +4949,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -5041,7 +4991,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -5083,7 +5033,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -5125,7 +5075,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -5167,7 +5117,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -5209,7 +5159,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -5251,7 +5201,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -5302,7 +5252,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -5344,7 +5294,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -5388,7 +5338,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -5430,7 +5380,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -5472,7 +5422,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -5516,7 +5466,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -5560,7 +5510,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -5604,7 +5554,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -5648,7 +5598,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -5692,7 +5642,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -5734,7 +5684,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -5776,7 +5726,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -5820,7 +5770,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -5862,7 +5812,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -5904,7 +5854,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -5948,7 +5898,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -5992,7 +5942,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -6036,7 +5986,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -6078,7 +6028,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -6120,7 +6070,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -6162,7 +6112,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -6204,7 +6154,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -6263,7 +6213,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -6305,7 +6255,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -6347,7 +6297,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -6389,7 +6339,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -6431,7 +6381,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -6473,7 +6423,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -6517,7 +6467,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -6561,7 +6511,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -6605,7 +6555,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -6647,7 +6597,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -6689,7 +6639,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -6728,7 +6678,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -6767,7 +6717,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -6813,7 +6763,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -6852,7 +6802,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -6891,7 +6841,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -6930,7 +6880,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -6969,7 +6919,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -7008,7 +6958,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -7046,7 +6996,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -7085,7 +7035,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -7124,7 +7074,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -7163,7 +7113,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -7202,7 +7152,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -7241,7 +7191,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -7280,7 +7230,7 @@
    "preferred": true,
    "preferred_area": "東野",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -7319,7 +7269,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -7358,7 +7308,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -7397,7 +7347,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -7436,7 +7386,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -7475,7 +7425,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -7514,7 +7464,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -7553,7 +7503,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -7592,7 +7542,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -7630,7 +7580,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -7668,7 +7618,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -7706,7 +7656,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-05",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -7745,7 +7695,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -7784,7 +7734,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -7823,7 +7773,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -7862,7 +7812,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -7901,7 +7851,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -7939,45 +7889,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
-   "new": false
-  },
-  {
-   "id": "suumo-20754693",
-   "city": "Hashimoto",
-   "source": "private",
-   "source_name": "SUUMO",
-   "source_url": "https://suumo.jp/chukoikkodate/wakayama/sc_hashimoto/nc_20754693/",
-   "title": "SUUMO 城山台２",
-   "land_old_house": false,
-   "address": "和歌山県橋本市城山台２",
-   "price_text": "380万円",
-   "price_yen": 3800000,
-   "rent": false,
-   "status": "",
-   "building_m2": 96.88,
-   "land_m2": 203.84,
-   "photo": null,
-   "farmland": false,
-   "listing_type": "used",
-   "landmark": "林間田園都市駅",
-   "notes": "間取り: 4LDK | 築年月: 1981年12月 | 沿線・駅: 南海高野線「林間田園都市」徒歩23分",
-   "lat": 34.350677000000005,
-   "lng": 135.608837,
-   "geo_approx": true,
-   "geo_level": "town",
-   "address_level": "full",
-   "maps_query": "和歌山県橋本市城山台２",
-   "land_tsubo": 61.7,
-   "total_land_m2": 203.84,
-   "total_land_tsubo": 61.7,
-   "match": false,
-   "near_match": false,
-   "has_extra_land": false,
-   "preferred": false,
-   "preferred_area": null,
-   "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -8015,7 +7927,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -8054,7 +7966,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -8092,7 +8004,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -8130,7 +8042,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -8168,7 +8080,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -8207,7 +8119,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -8246,7 +8158,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -8285,7 +8197,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -8324,7 +8236,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -8363,7 +8275,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -8401,45 +8313,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
-   "new": false
-  },
-  {
-   "id": "suumo-21565547",
-   "city": "Hashimoto",
-   "source": "private",
-   "source_name": "SUUMO",
-   "source_url": "https://suumo.jp/chukoikkodate/wakayama/sc_hashimoto/nc_21565547/",
-   "title": "SUUMO あやの台１-33-4",
-   "land_old_house": false,
-   "address": "和歌山県橋本市あやの台１-33-4",
-   "price_text": "1380万円",
-   "price_yen": 13800000,
-   "rent": false,
-   "status": "",
-   "building_m2": 114.27,
-   "land_m2": 176.74,
-   "photo": null,
-   "farmland": false,
-   "listing_type": "used",
-   "landmark": "隅田駅",
-   "notes": "間取り: 4LDK+S（納戸） | 築年月: 2006年12月 | 沿線・駅: ＪＲ和歌山線「隅田」徒歩25分",
-   "lat": 34.343071,
-   "lng": 135.650585,
-   "geo_approx": true,
-   "geo_level": "town",
-   "address_level": "full",
-   "maps_query": "和歌山県橋本市あやの台１-33-4",
-   "land_tsubo": 53.5,
-   "total_land_m2": 176.74,
-   "total_land_tsubo": 53.5,
-   "match": false,
-   "near_match": false,
-   "has_extra_land": false,
-   "preferred": false,
-   "preferred_area": null,
-   "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -8477,7 +8351,45 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
+   "new": false
+  },
+  {
+   "id": "suumo-21565547",
+   "city": "Hashimoto",
+   "source": "private",
+   "source_name": "SUUMO",
+   "source_url": "https://suumo.jp/chukoikkodate/wakayama/sc_hashimoto/nc_21565547/",
+   "title": "SUUMO あやの台１-33-4",
+   "land_old_house": false,
+   "address": "和歌山県橋本市あやの台１-33-4",
+   "price_text": "1380万円",
+   "price_yen": 13800000,
+   "rent": false,
+   "status": "",
+   "building_m2": 114.27,
+   "land_m2": 176.74,
+   "photo": null,
+   "farmland": false,
+   "listing_type": "used",
+   "landmark": "隅田駅",
+   "notes": "間取り: 4LDK+S（納戸） | 築年月: 2006年12月 | 沿線・駅: ＪＲ和歌山線「隅田」徒歩25分",
+   "lat": 34.343071,
+   "lng": 135.650585,
+   "geo_approx": true,
+   "geo_level": "town",
+   "address_level": "full",
+   "maps_query": "和歌山県橋本市あやの台１-33-4",
+   "land_tsubo": 53.5,
+   "total_land_m2": 176.74,
+   "total_land_tsubo": 53.5,
+   "match": false,
+   "near_match": false,
+   "has_extra_land": false,
+   "preferred": false,
+   "preferred_area": null,
+   "first_seen": "2026-10-19",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -8515,7 +8427,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -8553,7 +8465,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -8591,7 +8503,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -8630,7 +8542,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -8669,7 +8581,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": true
   },
   {
@@ -8708,7 +8620,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -8746,7 +8658,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -8784,7 +8696,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -8823,7 +8735,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -8861,7 +8773,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -8900,7 +8812,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -8939,7 +8851,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -8977,7 +8889,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -9016,7 +8928,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -9054,7 +8966,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": true
   },
   {
@@ -9093,7 +9005,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -9132,7 +9044,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -9171,7 +9083,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": true
   },
   {
@@ -9209,7 +9121,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -9247,7 +9159,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -9286,7 +9198,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": true
   },
   {
@@ -9324,45 +9236,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-01",
-   "last_seen": "2026-12-13",
-   "new": false
-  },
-  {
-   "id": "suumo-21829261",
-   "city": "Tatsuno",
-   "source": "private",
-   "source_name": "SUUMO",
-   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_tatsuno/nc_21829261/",
-   "title": "SUUMO 新宮町新宮625-1",
-   "land_old_house": false,
-   "address": "兵庫県たつの市新宮町新宮625-1",
-   "price_text": "100万円",
-   "price_yen": 1000000,
-   "rent": false,
-   "status": "",
-   "building_m2": 195.45,
-   "land_m2": 144.16,
-   "photo": null,
-   "farmland": false,
-   "listing_type": "used",
-   "landmark": "播磨新宮駅",
-   "notes": "間取り: 8DK | 築年月: 1965年4月 | 沿線・駅: ＪＲ姫新線「播磨新宮」徒歩8分",
-   "lat": 34.917229999999996,
-   "lng": 134.54934500000002,
-   "geo_approx": true,
-   "geo_level": "town",
-   "address_level": "full",
-   "maps_query": "兵庫県たつの市新宮町新宮625-1",
-   "land_tsubo": 43.6,
-   "total_land_m2": 144.16,
-   "total_land_tsubo": 43.6,
-   "match": false,
-   "near_match": false,
-   "has_extra_land": false,
-   "preferred": false,
-   "preferred_area": null,
-   "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -9400,7 +9274,45 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
+   "new": false
+  },
+  {
+   "id": "suumo-21829261",
+   "city": "Tatsuno",
+   "source": "private",
+   "source_name": "SUUMO",
+   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_tatsuno/nc_21829261/",
+   "title": "SUUMO 新宮町新宮625-1",
+   "land_old_house": false,
+   "address": "兵庫県たつの市新宮町新宮625-1",
+   "price_text": "100万円",
+   "price_yen": 1000000,
+   "rent": false,
+   "status": "",
+   "building_m2": 195.45,
+   "land_m2": 144.16,
+   "photo": null,
+   "farmland": false,
+   "listing_type": "used",
+   "landmark": "播磨新宮駅",
+   "notes": "間取り: 8DK | 築年月: 1965年4月 | 沿線・駅: ＪＲ姫新線「播磨新宮」徒歩8分",
+   "lat": 34.917229999999996,
+   "lng": 134.54934500000002,
+   "geo_approx": true,
+   "geo_level": "town",
+   "address_level": "full",
+   "maps_query": "兵庫県たつの市新宮町新宮625-1",
+   "land_tsubo": 43.6,
+   "total_land_m2": 144.16,
+   "total_land_tsubo": 43.6,
+   "match": false,
+   "near_match": false,
+   "has_extra_land": false,
+   "preferred": false,
+   "preferred_area": null,
+   "first_seen": "2026-10-19",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -9438,7 +9350,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -9476,7 +9388,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -9514,7 +9426,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -9553,7 +9465,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -9592,7 +9504,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -9630,7 +9542,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -9669,7 +9581,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -9708,7 +9620,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -9747,7 +9659,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -9786,7 +9698,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -9825,7 +9737,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -9863,7 +9775,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -9902,46 +9814,8 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": true
-  },
-  {
-   "id": "suumo-21273600",
-   "city": "Tatsuno",
-   "source": "private",
-   "source_name": "SUUMO",
-   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_tatsuno/nc_21273600/",
-   "title": "SUUMO 御津町苅屋453-10",
-   "land_old_house": false,
-   "address": "兵庫県たつの市御津町苅屋453-10",
-   "price_text": "630万円",
-   "price_yen": 6300000,
-   "rent": false,
-   "status": "",
-   "building_m2": 102.66,
-   "land_m2": 133.61,
-   "photo": null,
-   "farmland": false,
-   "listing_type": "used",
-   "landmark": "山陽網干駅",
-   "notes": "間取り: 4LDK | 築年月: 1993年5月 | 沿線・駅: 山陽電鉄網干線「山陽網干」徒歩45分",
-   "lat": 34.784803000000004,
-   "lng": 134.565264,
-   "geo_approx": true,
-   "geo_level": "town",
-   "address_level": "full",
-   "maps_query": "兵庫県たつの市御津町苅屋453-10",
-   "land_tsubo": 40.4,
-   "total_land_m2": 133.61,
-   "total_land_tsubo": 40.4,
-   "match": false,
-   "near_match": false,
-   "has_extra_land": false,
-   "preferred": false,
-   "preferred_area": null,
-   "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
-   "new": false
   },
   {
    "id": "suumo-20511191",
@@ -9978,85 +9852,45 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
-   "id": "suumo-22109117",
+   "id": "suumo-21273600",
    "city": "Tatsuno",
    "source": "private",
    "source_name": "SUUMO",
-   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_tatsuno/nc_22109117/",
-   "title": "SUUMO 御津町朝臣",
+   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_tatsuno/nc_21273600/",
+   "title": "SUUMO 御津町苅屋453-10",
    "land_old_house": false,
-   "address": "兵庫県たつの市御津町朝臣",
-   "price_text": "980万円",
-   "price_yen": 9800000,
+   "address": "兵庫県たつの市御津町苅屋453-10",
+   "price_text": "630万円",
+   "price_yen": 6300000,
    "rent": false,
    "status": "",
-   "building_m2": 135.66,
-   "land_m2": 165.56,
+   "building_m2": 102.66,
+   "land_m2": 133.61,
    "photo": null,
    "farmland": false,
    "listing_type": "used",
    "landmark": "山陽網干駅",
-   "notes": "間取り: 5DK | 築年月: 1996年5月 | 沿線・駅: 山陽電鉄網干線「山陽網干」徒歩44分",
-   "lat": 34.788688,
-   "lng": 134.55333499999998,
+   "notes": "間取り: 4LDK | 築年月: 1993年5月 | 沿線・駅: 山陽電鉄網干線「山陽網干」徒歩45分",
+   "lat": 34.784803000000004,
+   "lng": 134.565264,
    "geo_approx": true,
    "geo_level": "town",
-   "address_level": "town",
-   "maps_query": "兵庫県たつの市御津町朝臣",
-   "approx_note": "No street address listed — approx: 御津町朝臣 (near 山陽網干駅)",
-   "land_tsubo": 50.1,
-   "total_land_m2": 165.56,
-   "total_land_tsubo": 50.1,
+   "address_level": "full",
+   "maps_query": "兵庫県たつの市御津町苅屋453-10",
+   "land_tsubo": 40.4,
+   "total_land_m2": 133.61,
+   "total_land_tsubo": 40.4,
    "match": false,
    "near_match": false,
    "has_extra_land": false,
    "preferred": false,
    "preferred_area": null,
-   "first_seen": "2026-11-05",
-   "last_seen": "2026-12-13",
-   "new": false
-  },
-  {
-   "id": "suumo-78210760",
-   "city": "Tatsuno",
-   "source": "private",
-   "source_name": "SUUMO",
-   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_tatsuno/nc_78210760/",
-   "title": "SUUMO 御津町朝臣",
-   "land_old_house": false,
-   "address": "兵庫県たつの市御津町朝臣",
-   "price_text": "980万円",
-   "price_yen": 9800000,
-   "rent": false,
-   "status": "",
-   "building_m2": 216.12,
-   "land_m2": 203.19,
-   "photo": null,
-   "farmland": false,
-   "listing_type": "used",
-   "landmark": "竜野駅",
-   "notes": "間取り: 7LDK+S（納戸） | 築年月: 1996年3月 | 沿線・駅: ＪＲ山陽本線「竜野」バス1分停歩9分",
-   "lat": 34.790728,
-   "lng": 134.55459499999998,
-   "geo_approx": true,
-   "geo_level": "town",
-   "address_level": "town",
-   "maps_query": "兵庫県たつの市御津町朝臣",
-   "approx_note": "No street address listed — approx: 御津町朝臣 (near 竜野駅)",
-   "land_tsubo": 61.5,
-   "total_land_m2": 203.19,
-   "total_land_tsubo": 61.5,
-   "match": false,
-   "near_match": false,
-   "has_extra_land": false,
-   "preferred": false,
-   "preferred_area": null,
-   "first_seen": "2026-10-25",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-10-19",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -10095,7 +9929,85 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
+   "new": false
+  },
+  {
+   "id": "suumo-22109117",
+   "city": "Tatsuno",
+   "source": "private",
+   "source_name": "SUUMO",
+   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_tatsuno/nc_22109117/",
+   "title": "SUUMO 御津町朝臣",
+   "land_old_house": false,
+   "address": "兵庫県たつの市御津町朝臣",
+   "price_text": "980万円",
+   "price_yen": 9800000,
+   "rent": false,
+   "status": "",
+   "building_m2": 135.66,
+   "land_m2": 165.56,
+   "photo": null,
+   "farmland": false,
+   "listing_type": "used",
+   "landmark": "山陽網干駅",
+   "notes": "間取り: 5DK | 築年月: 1996年5月 | 沿線・駅: 山陽電鉄網干線「山陽網干」徒歩44分",
+   "lat": 34.788688,
+   "lng": 134.55333499999998,
+   "geo_approx": true,
+   "geo_level": "town",
+   "address_level": "town",
+   "maps_query": "兵庫県たつの市御津町朝臣",
+   "approx_note": "No street address listed — approx: 御津町朝臣 (near 山陽網干駅)",
+   "land_tsubo": 50.1,
+   "total_land_m2": 165.56,
+   "total_land_tsubo": 50.1,
+   "match": false,
+   "near_match": false,
+   "has_extra_land": false,
+   "preferred": false,
+   "preferred_area": null,
+   "first_seen": "2026-11-05",
+   "last_seen": "2026-12-14",
+   "new": false
+  },
+  {
+   "id": "suumo-78210760",
+   "city": "Tatsuno",
+   "source": "private",
+   "source_name": "SUUMO",
+   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_tatsuno/nc_78210760/",
+   "title": "SUUMO 御津町朝臣",
+   "land_old_house": false,
+   "address": "兵庫県たつの市御津町朝臣",
+   "price_text": "980万円",
+   "price_yen": 9800000,
+   "rent": false,
+   "status": "",
+   "building_m2": 216.12,
+   "land_m2": 203.19,
+   "photo": null,
+   "farmland": false,
+   "listing_type": "used",
+   "landmark": "竜野駅",
+   "notes": "間取り: 7LDK+S（納戸） | 築年月: 1996年3月 | 沿線・駅: ＪＲ山陽本線「竜野」バス1分停歩9分",
+   "lat": 34.790728,
+   "lng": 134.55459499999998,
+   "geo_approx": true,
+   "geo_level": "town",
+   "address_level": "town",
+   "maps_query": "兵庫県たつの市御津町朝臣",
+   "approx_note": "No street address listed — approx: 御津町朝臣 (near 竜野駅)",
+   "land_tsubo": 61.5,
+   "total_land_m2": 203.19,
+   "total_land_tsubo": 61.5,
+   "match": false,
+   "near_match": false,
+   "has_extra_land": false,
+   "preferred": false,
+   "preferred_area": null,
+   "first_seen": "2026-10-25",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -10133,7 +10045,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -10172,7 +10084,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -10210,7 +10122,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -10249,7 +10161,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -10287,7 +10199,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -10326,7 +10238,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -10364,7 +10276,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -10403,7 +10315,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -10442,7 +10354,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -10481,7 +10393,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -10520,7 +10432,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -10559,7 +10471,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -10597,7 +10509,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -10636,7 +10548,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -10675,7 +10587,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -10714,7 +10626,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -10752,7 +10664,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -10790,7 +10702,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -10829,7 +10741,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -10868,7 +10780,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -10907,46 +10819,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
-   "new": false
-  },
-  {
-   "id": "suumo-20871708",
-   "city": "Tatsuno",
-   "source": "private",
-   "source_name": "SUUMO",
-   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_tatsuno/nc_20871708/",
-   "title": "SUUMO 龍野町宮脇",
-   "land_old_house": false,
-   "address": "兵庫県たつの市龍野町宮脇",
-   "price_text": "2680万円",
-   "price_yen": 26800000,
-   "rent": false,
-   "status": "",
-   "building_m2": 181.82,
-   "land_m2": 728.03,
-   "photo": null,
-   "farmland": false,
-   "listing_type": "used",
-   "landmark": "本竜野駅",
-   "notes": "間取り: 4LDK+S（納戸） | 築年月: 1982年11月 | 沿線・駅: ＪＲ姫新線「本竜野」徒歩13分",
-   "lat": 34.851707,
-   "lng": 134.55867600000002,
-   "geo_approx": true,
-   "geo_level": "town",
-   "address_level": "town",
-   "maps_query": "兵庫県たつの市龍野町宮脇",
-   "approx_note": "No street address listed — approx: 龍野町宮脇 (near 本竜野駅)",
-   "land_tsubo": 220.2,
-   "total_land_m2": 728.03,
-   "total_land_tsubo": 220.2,
-   "match": false,
-   "near_match": false,
-   "has_extra_land": false,
-   "preferred": false,
-   "preferred_area": null,
-   "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -10985,7 +10858,46 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
+   "new": false
+  },
+  {
+   "id": "suumo-20871708",
+   "city": "Tatsuno",
+   "source": "private",
+   "source_name": "SUUMO",
+   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_tatsuno/nc_20871708/",
+   "title": "SUUMO 龍野町宮脇",
+   "land_old_house": false,
+   "address": "兵庫県たつの市龍野町宮脇",
+   "price_text": "2680万円",
+   "price_yen": 26800000,
+   "rent": false,
+   "status": "",
+   "building_m2": 181.82,
+   "land_m2": 728.03,
+   "photo": null,
+   "farmland": false,
+   "listing_type": "used",
+   "landmark": "本竜野駅",
+   "notes": "間取り: 4LDK+S（納戸） | 築年月: 1982年11月 | 沿線・駅: ＪＲ姫新線「本竜野」徒歩13分",
+   "lat": 34.851707,
+   "lng": 134.55867600000002,
+   "geo_approx": true,
+   "geo_level": "town",
+   "address_level": "town",
+   "maps_query": "兵庫県たつの市龍野町宮脇",
+   "approx_note": "No street address listed — approx: 龍野町宮脇 (near 本竜野駅)",
+   "land_tsubo": 220.2,
+   "total_land_m2": 728.03,
+   "total_land_tsubo": 220.2,
+   "match": false,
+   "near_match": false,
+   "has_extra_land": false,
+   "preferred": false,
+   "preferred_area": null,
+   "first_seen": "2026-10-19",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -11024,7 +10936,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -11063,7 +10975,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -11102,7 +11014,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -11141,7 +11053,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -11180,7 +11092,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": true
   },
   {
@@ -11218,7 +11130,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -11257,7 +11169,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -11296,7 +11208,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -11335,7 +11247,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -11373,7 +11285,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -11412,7 +11324,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -11424,8 +11336,8 @@
    "title": "SUUMO 三田市ゆりのき台一丁目　一戸建",
    "land_old_house": false,
    "address": "兵庫県三田市ゆりのき台１",
-   "price_text": "3180万円",
-   "price_yen": 31800000,
+   "price_text": "2980万円",
+   "price_yen": 29800000,
    "rent": false,
    "status": "",
    "building_m2": 126.46,
@@ -11450,7 +11362,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -11488,7 +11400,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -11527,7 +11439,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -11566,7 +11478,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -11604,7 +11516,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -11642,7 +11554,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -11680,7 +11592,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -11718,7 +11630,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -11756,7 +11668,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -11794,45 +11706,45 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
-   "id": "suumo-22019490",
+   "id": "suumo-21630324",
    "city": "Sanda",
    "source": "private",
    "source_name": "SUUMO",
-   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_sanda/nc_22019490/",
-   "title": "SUUMO ゆりのき台５",
+   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_sanda/nc_21630324/",
+   "title": "SUUMO けやき台５",
    "land_old_house": false,
-   "address": "兵庫県三田市ゆりのき台５",
-   "price_text": "4780万円",
-   "price_yen": 47800000,
+   "address": "兵庫県三田市けやき台５",
+   "price_text": "4580万円",
+   "price_yen": 45800000,
    "rent": false,
    "status": "",
-   "building_m2": 134.55,
-   "land_m2": 189.49,
+   "building_m2": 137.9,
+   "land_m2": 208.46,
    "photo": null,
    "farmland": false,
    "listing_type": "used",
    "landmark": "ウッディタウン中央駅",
-   "notes": "間取り: 4LDK | 築年月: 2010年9月 | 沿線・駅: 神戸電鉄公園都市線「ウッディタウン中央」徒歩13分",
-   "lat": 34.914977,
-   "lng": 135.182801,
+   "notes": "間取り: 5LDKK+S（納戸） | 築年月: 2013年3月 | 沿線・駅: 神戸電鉄公園都市線「ウッディタウン中央」徒歩10分",
+   "lat": 34.910845,
+   "lng": 135.187387,
    "geo_approx": true,
    "geo_level": "town",
    "address_level": "full",
-   "maps_query": "兵庫県三田市ゆりのき台５",
-   "land_tsubo": 57.3,
-   "total_land_m2": 189.49,
-   "total_land_tsubo": 57.3,
+   "maps_query": "兵庫県三田市けやき台５",
+   "land_tsubo": 63.1,
+   "total_land_m2": 208.46,
+   "total_land_tsubo": 63.1,
    "match": false,
    "near_match": false,
    "has_extra_land": false,
    "preferred": false,
    "preferred_area": null,
-   "first_seen": "2026-10-25",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-10-20",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -11871,7 +11783,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -11910,7 +11822,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -11949,7 +11861,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -11988,7 +11900,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -12027,46 +11939,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-13",
-   "new": false
-  },
-  {
-   "id": "suumo-21789294",
-   "city": "Sanda",
-   "source": "private",
-   "source_name": "SUUMO",
-   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_sanda/nc_21789294/",
-   "title": "SUUMO 大原",
-   "land_old_house": false,
-   "address": "兵庫県三田市大原",
-   "price_text": "540万円",
-   "price_yen": 5400000,
-   "rent": false,
-   "status": "",
-   "building_m2": 88.25,
-   "land_m2": 120.92,
-   "photo": null,
-   "farmland": false,
-   "listing_type": "used",
-   "landmark": "三田駅",
-   "notes": "間取り: 5DK | 築年月: 1971年8月 | 沿線・駅: ＪＲ福知山線「三田」バス10分停歩6分",
-   "lat": 34.911135,
-   "lng": 135.22754300000003,
-   "geo_approx": true,
-   "geo_level": "town",
-   "address_level": "town",
-   "maps_query": "兵庫県三田市大原",
-   "approx_note": "No street address listed — approx: 大原 (near 三田駅)",
-   "land_tsubo": 36.6,
-   "total_land_m2": 120.92,
-   "total_land_tsubo": 36.6,
-   "match": false,
-   "near_match": false,
-   "has_extra_land": false,
-   "preferred": false,
-   "preferred_area": null,
-   "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -12105,7 +11978,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -12144,7 +12017,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -12183,7 +12056,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -12222,7 +12095,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -12261,7 +12134,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -12300,7 +12173,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -12339,7 +12212,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -12377,7 +12250,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -12416,7 +12289,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -12455,7 +12328,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -12494,7 +12367,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -12532,121 +12405,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
-   "new": false
-  },
-  {
-   "id": "suumo-21837671",
-   "city": "Sanda",
-   "source": "private",
-   "source_name": "SUUMO",
-   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_sanda/nc_21837671/",
-   "title": "SUUMO つつじが丘北１",
-   "land_old_house": false,
-   "address": "兵庫県三田市つつじが丘北１",
-   "price_text": "880万円",
-   "price_yen": 8800000,
-   "rent": false,
-   "status": "",
-   "building_m2": 130.0,
-   "land_m2": 194.23,
-   "photo": null,
-   "farmland": false,
-   "listing_type": "used",
-   "landmark": "相野駅",
-   "notes": "間取り: 5LDK | 築年月: 1997年7月 | 沿線・駅: ＪＲ福知山線「相野」バス5分停歩3分",
-   "lat": 34.94918,
-   "lng": 135.133803,
-   "geo_approx": true,
-   "geo_level": "town",
-   "address_level": "full",
-   "maps_query": "兵庫県三田市つつじが丘北１",
-   "land_tsubo": 58.8,
-   "total_land_m2": 194.23,
-   "total_land_tsubo": 58.8,
-   "match": false,
-   "near_match": false,
-   "has_extra_land": false,
-   "preferred": false,
-   "preferred_area": null,
-   "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
-   "new": false
-  },
-  {
-   "id": "suumo-21542203",
-   "city": "Sanda",
-   "source": "private",
-   "source_name": "SUUMO",
-   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_sanda/nc_21542203/",
-   "title": "SUUMO つつじが丘北４",
-   "land_old_house": false,
-   "address": "兵庫県三田市つつじが丘北４",
-   "price_text": "880万円",
-   "price_yen": 8800000,
-   "rent": false,
-   "status": "",
-   "building_m2": 145.56,
-   "land_m2": 196.45,
-   "photo": null,
-   "farmland": false,
-   "listing_type": "used",
-   "landmark": "相野駅",
-   "notes": "間取り: 3LDK+S（納戸） | 築年月: 1996年8月 | 沿線・駅: ＪＲ福知山線「相野」徒歩38分",
-   "lat": 34.945579,
-   "lng": 135.127918,
-   "geo_approx": true,
-   "geo_level": "town",
-   "address_level": "full",
-   "maps_query": "兵庫県三田市つつじが丘北４",
-   "land_tsubo": 59.4,
-   "total_land_m2": 196.45,
-   "total_land_tsubo": 59.4,
-   "match": false,
-   "near_match": false,
-   "has_extra_land": false,
-   "preferred": false,
-   "preferred_area": null,
-   "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
-   "new": false
-  },
-  {
-   "id": "suumo-21837666",
-   "city": "Sanda",
-   "source": "private",
-   "source_name": "SUUMO",
-   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_sanda/nc_21837666/",
-   "title": "SUUMO つつじが丘北１",
-   "land_old_house": false,
-   "address": "兵庫県三田市つつじが丘北１",
-   "price_text": "880万円",
-   "price_yen": 8800000,
-   "rent": false,
-   "status": "",
-   "building_m2": 107.19,
-   "land_m2": 201.55,
-   "photo": null,
-   "farmland": false,
-   "listing_type": "used",
-   "landmark": "相野駅",
-   "notes": "間取り: 4LDK | 築年月: 1996年9月 | 沿線・駅: ＪＲ福知山線「相野」バス9分停歩5分",
-   "lat": 34.9475,
-   "lng": 135.131943,
-   "geo_approx": true,
-   "geo_level": "town",
-   "address_level": "full",
-   "maps_query": "兵庫県三田市つつじが丘北１",
-   "land_tsubo": 61.0,
-   "total_land_m2": 201.55,
-   "total_land_tsubo": 61.0,
-   "match": false,
-   "near_match": false,
-   "has_extra_land": false,
-   "preferred": false,
-   "preferred_area": null,
-   "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -12685,7 +12444,121 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
+   "new": false
+  },
+  {
+   "id": "suumo-21837671",
+   "city": "Sanda",
+   "source": "private",
+   "source_name": "SUUMO",
+   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_sanda/nc_21837671/",
+   "title": "SUUMO つつじが丘北１",
+   "land_old_house": false,
+   "address": "兵庫県三田市つつじが丘北１",
+   "price_text": "880万円",
+   "price_yen": 8800000,
+   "rent": false,
+   "status": "",
+   "building_m2": 130.0,
+   "land_m2": 194.23,
+   "photo": null,
+   "farmland": false,
+   "listing_type": "used",
+   "landmark": "相野駅",
+   "notes": "間取り: 5LDK | 築年月: 1997年7月 | 沿線・駅: ＪＲ福知山線「相野」バス5分停歩3分",
+   "lat": 34.94918,
+   "lng": 135.133803,
+   "geo_approx": true,
+   "geo_level": "town",
+   "address_level": "full",
+   "maps_query": "兵庫県三田市つつじが丘北１",
+   "land_tsubo": 58.8,
+   "total_land_m2": 194.23,
+   "total_land_tsubo": 58.8,
+   "match": false,
+   "near_match": false,
+   "has_extra_land": false,
+   "preferred": false,
+   "preferred_area": null,
+   "first_seen": "2026-10-20",
+   "last_seen": "2026-12-14",
+   "new": false
+  },
+  {
+   "id": "suumo-21542203",
+   "city": "Sanda",
+   "source": "private",
+   "source_name": "SUUMO",
+   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_sanda/nc_21542203/",
+   "title": "SUUMO つつじが丘北４",
+   "land_old_house": false,
+   "address": "兵庫県三田市つつじが丘北４",
+   "price_text": "880万円",
+   "price_yen": 8800000,
+   "rent": false,
+   "status": "",
+   "building_m2": 145.56,
+   "land_m2": 196.45,
+   "photo": null,
+   "farmland": false,
+   "listing_type": "used",
+   "landmark": "相野駅",
+   "notes": "間取り: 3LDK+S（納戸） | 築年月: 1996年8月 | 沿線・駅: ＪＲ福知山線「相野」徒歩38分",
+   "lat": 34.945579,
+   "lng": 135.127918,
+   "geo_approx": true,
+   "geo_level": "town",
+   "address_level": "full",
+   "maps_query": "兵庫県三田市つつじが丘北４",
+   "land_tsubo": 59.4,
+   "total_land_m2": 196.45,
+   "total_land_tsubo": 59.4,
+   "match": false,
+   "near_match": false,
+   "has_extra_land": false,
+   "preferred": false,
+   "preferred_area": null,
+   "first_seen": "2026-10-20",
+   "last_seen": "2026-12-14",
+   "new": false
+  },
+  {
+   "id": "suumo-21837666",
+   "city": "Sanda",
+   "source": "private",
+   "source_name": "SUUMO",
+   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_sanda/nc_21837666/",
+   "title": "SUUMO つつじが丘北１",
+   "land_old_house": false,
+   "address": "兵庫県三田市つつじが丘北１",
+   "price_text": "880万円",
+   "price_yen": 8800000,
+   "rent": false,
+   "status": "",
+   "building_m2": 107.19,
+   "land_m2": 201.55,
+   "photo": null,
+   "farmland": false,
+   "listing_type": "used",
+   "landmark": "相野駅",
+   "notes": "間取り: 4LDK | 築年月: 1996年9月 | 沿線・駅: ＪＲ福知山線「相野」バス9分停歩5分",
+   "lat": 34.9475,
+   "lng": 135.131943,
+   "geo_approx": true,
+   "geo_level": "town",
+   "address_level": "full",
+   "maps_query": "兵庫県三田市つつじが丘北１",
+   "land_tsubo": 61.0,
+   "total_land_m2": 201.55,
+   "total_land_tsubo": 61.0,
+   "match": false,
+   "near_match": false,
+   "has_extra_land": false,
+   "preferred": false,
+   "preferred_area": null,
+   "first_seen": "2026-10-20",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -12724,7 +12597,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -12763,7 +12636,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -12801,7 +12674,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-22",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -12839,8 +12712,8 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-13",
-   "new": true
+   "last_seen": "2026-12-14",
+   "new": false
   },
   {
    "id": "suumo-21837670",
@@ -12877,7 +12750,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -12915,7 +12788,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -12953,7 +12826,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -12992,7 +12865,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -13030,7 +12903,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": true
   },
   {
@@ -13069,7 +12942,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -13107,45 +12980,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-03",
-   "last_seen": "2026-12-13",
-   "new": false
-  },
-  {
-   "id": "suumo-21974103",
-   "city": "Sanda",
-   "source": "private",
-   "source_name": "SUUMO",
-   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_sanda/nc_21974103/",
-   "title": "SUUMO 狭間が丘４",
-   "land_old_house": false,
-   "address": "兵庫県三田市狭間が丘４",
-   "price_text": "1380万円",
-   "price_yen": 13800000,
-   "rent": false,
-   "status": "",
-   "building_m2": 94.77,
-   "land_m2": 125.37,
-   "photo": null,
-   "farmland": false,
-   "listing_type": "used",
-   "landmark": "フラワータウン駅",
-   "notes": "間取り: 4LDK | 築年月: 1987年12月 | 沿線・駅: 神戸電鉄公園都市線「フラワータウン」徒歩14分",
-   "lat": 34.880241000000005,
-   "lng": 135.202456,
-   "geo_approx": true,
-   "geo_level": "town",
-   "address_level": "full",
-   "maps_query": "兵庫県三田市狭間が丘４",
-   "land_tsubo": 37.9,
-   "total_land_m2": 125.37,
-   "total_land_tsubo": 37.9,
-   "match": false,
-   "near_match": false,
-   "has_extra_land": false,
-   "preferred": false,
-   "preferred_area": null,
-   "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -13183,7 +13018,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -13222,8 +13057,46 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": true
+  },
+  {
+   "id": "suumo-21974103",
+   "city": "Sanda",
+   "source": "private",
+   "source_name": "SUUMO",
+   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_sanda/nc_21974103/",
+   "title": "SUUMO 狭間が丘４",
+   "land_old_house": false,
+   "address": "兵庫県三田市狭間が丘４",
+   "price_text": "1380万円",
+   "price_yen": 13800000,
+   "rent": false,
+   "status": "",
+   "building_m2": 94.77,
+   "land_m2": 125.37,
+   "photo": null,
+   "farmland": false,
+   "listing_type": "used",
+   "landmark": "フラワータウン駅",
+   "notes": "間取り: 4LDK | 築年月: 1987年12月 | 沿線・駅: 神戸電鉄公園都市線「フラワータウン」徒歩14分",
+   "lat": 34.880241000000005,
+   "lng": 135.202456,
+   "geo_approx": true,
+   "geo_level": "town",
+   "address_level": "full",
+   "maps_query": "兵庫県三田市狭間が丘４",
+   "land_tsubo": 37.9,
+   "total_land_m2": 125.37,
+   "total_land_tsubo": 37.9,
+   "match": false,
+   "near_match": false,
+   "has_extra_land": false,
+   "preferred": false,
+   "preferred_area": null,
+   "first_seen": "2026-10-20",
+   "last_seen": "2026-12-14",
+   "new": false
   },
   {
    "id": "suumo-20835592",
@@ -13260,7 +13133,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -13299,7 +13172,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -13338,7 +13211,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": true
   },
   {
@@ -13376,7 +13249,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -13415,45 +13288,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-14",
-   "last_seen": "2026-12-13",
-   "new": false
-  },
-  {
-   "id": "suumo-21332962",
-   "city": "Sanda",
-   "source": "private",
-   "source_name": "SUUMO",
-   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_sanda/nc_21332962/",
-   "title": "SUUMO 友が丘１",
-   "land_old_house": false,
-   "address": "兵庫県三田市友が丘１",
-   "price_text": "1780万円",
-   "price_yen": 17800000,
-   "rent": false,
-   "status": "",
-   "building_m2": 101.08,
-   "land_m2": 235.02,
-   "photo": null,
-   "farmland": false,
-   "listing_type": "used",
-   "landmark": "三田駅",
-   "notes": "間取り: 5DK | 築年月: 1984年7月 | 沿線・駅: ＪＲ福知山線「三田」徒歩24分",
-   "lat": 34.903861,
-   "lng": 135.22455,
-   "geo_approx": true,
-   "geo_level": "town",
-   "address_level": "full",
-   "maps_query": "兵庫県三田市友が丘１",
-   "land_tsubo": 71.1,
-   "total_land_m2": 235.02,
-   "total_land_tsubo": 71.1,
-   "match": false,
-   "near_match": false,
-   "has_extra_land": false,
-   "preferred": false,
-   "preferred_area": null,
-   "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -13491,7 +13326,83 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
+   "new": false
+  },
+  {
+   "id": "suumo-21332962",
+   "city": "Sanda",
+   "source": "private",
+   "source_name": "SUUMO",
+   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_sanda/nc_21332962/",
+   "title": "SUUMO 友が丘１",
+   "land_old_house": false,
+   "address": "兵庫県三田市友が丘１",
+   "price_text": "1780万円",
+   "price_yen": 17800000,
+   "rent": false,
+   "status": "",
+   "building_m2": 101.08,
+   "land_m2": 235.02,
+   "photo": null,
+   "farmland": false,
+   "listing_type": "used",
+   "landmark": "三田駅",
+   "notes": "間取り: 5DK | 築年月: 1984年7月 | 沿線・駅: ＪＲ福知山線「三田」徒歩24分",
+   "lat": 34.903861,
+   "lng": 135.22455,
+   "geo_approx": true,
+   "geo_level": "town",
+   "address_level": "full",
+   "maps_query": "兵庫県三田市友が丘１",
+   "land_tsubo": 71.1,
+   "total_land_m2": 235.02,
+   "total_land_tsubo": 71.1,
+   "match": false,
+   "near_match": false,
+   "has_extra_land": false,
+   "preferred": false,
+   "preferred_area": null,
+   "first_seen": "2026-10-20",
+   "last_seen": "2026-12-14",
+   "new": false
+  },
+  {
+   "id": "suumo-21997569",
+   "city": "Sanda",
+   "source": "private",
+   "source_name": "SUUMO",
+   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_sanda/nc_21997569/",
+   "title": "SUUMO 武庫が丘６",
+   "land_old_house": false,
+   "address": "兵庫県三田市武庫が丘６",
+   "price_text": "1780万円",
+   "price_yen": 17800000,
+   "rent": false,
+   "status": "",
+   "building_m2": 112.83,
+   "land_m2": 228.97,
+   "photo": null,
+   "farmland": false,
+   "listing_type": "used",
+   "landmark": "フラワータウン駅",
+   "notes": "間取り: 5LDK | 築年月: 1982年9月 | 沿線・駅: 神戸電鉄公園都市線「フラワータウン」徒歩13分",
+   "lat": 34.887049999999995,
+   "lng": 135.207593,
+   "geo_approx": true,
+   "geo_level": "town",
+   "address_level": "full",
+   "maps_query": "兵庫県三田市武庫が丘６",
+   "land_tsubo": 69.3,
+   "total_land_m2": 228.97,
+   "total_land_tsubo": 69.3,
+   "match": false,
+   "near_match": false,
+   "has_extra_land": false,
+   "preferred": false,
+   "preferred_area": null,
+   "first_seen": "2026-10-22",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -13529,7 +13440,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": true
   },
   {
@@ -13567,7 +13478,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -13606,7 +13517,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -13644,45 +13555,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
-   "new": false
-  },
-  {
-   "id": "suumo-21997569",
-   "city": "Sanda",
-   "source": "private",
-   "source_name": "SUUMO",
-   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_sanda/nc_21997569/",
-   "title": "SUUMO 武庫が丘６",
-   "land_old_house": false,
-   "address": "兵庫県三田市武庫が丘６",
-   "price_text": "1880万円",
-   "price_yen": 18800000,
-   "rent": false,
-   "status": "",
-   "building_m2": 112.83,
-   "land_m2": 228.97,
-   "photo": null,
-   "farmland": false,
-   "listing_type": "used",
-   "landmark": "フラワータウン駅",
-   "notes": "間取り: 5LDK | 築年月: 1982年9月 | 沿線・駅: 神戸電鉄公園都市線「フラワータウン」徒歩13分",
-   "lat": 34.887049999999995,
-   "lng": 135.207593,
-   "geo_approx": true,
-   "geo_level": "town",
-   "address_level": "full",
-   "maps_query": "兵庫県三田市武庫が丘６",
-   "land_tsubo": 69.3,
-   "total_land_m2": 228.97,
-   "total_land_tsubo": 69.3,
-   "match": false,
-   "near_match": false,
-   "has_extra_land": false,
-   "preferred": false,
-   "preferred_area": null,
-   "first_seen": "2026-10-22",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -13720,7 +13593,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -13758,7 +13631,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -13796,7 +13669,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -13834,7 +13707,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -13872,7 +13745,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -13910,45 +13783,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-13",
-   "new": false
-  },
-  {
-   "id": "suumo-21837679",
-   "city": "Sanda",
-   "source": "private",
-   "source_name": "SUUMO",
-   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_sanda/nc_21837679/",
-   "title": "SUUMO あかしあ台１",
-   "land_old_house": false,
-   "address": "兵庫県三田市あかしあ台１",
-   "price_text": "2380万円",
-   "price_yen": 23800000,
-   "rent": false,
-   "status": "",
-   "building_m2": 119.24,
-   "land_m2": 228.96,
-   "photo": null,
-   "farmland": false,
-   "listing_type": "used",
-   "landmark": "南ウッディタウン駅",
-   "notes": "間取り: 4LDK+S（納戸） | 築年月: 1988年10月 | 沿線・駅: 神戸電鉄公園都市線「南ウッディタウン」徒歩10分",
-   "lat": 34.897599,
-   "lng": 135.186627,
-   "geo_approx": true,
-   "geo_level": "town",
-   "address_level": "full",
-   "maps_query": "兵庫県三田市あかしあ台１",
-   "land_tsubo": 69.3,
-   "total_land_m2": 228.96,
-   "total_land_tsubo": 69.3,
-   "match": false,
-   "near_match": false,
-   "has_extra_land": false,
-   "preferred": false,
-   "preferred_area": null,
-   "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -13986,7 +13821,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -14024,7 +13859,45 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
+   "new": false
+  },
+  {
+   "id": "suumo-21837679",
+   "city": "Sanda",
+   "source": "private",
+   "source_name": "SUUMO",
+   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_sanda/nc_21837679/",
+   "title": "SUUMO あかしあ台１",
+   "land_old_house": false,
+   "address": "兵庫県三田市あかしあ台１",
+   "price_text": "2380万円",
+   "price_yen": 23800000,
+   "rent": false,
+   "status": "",
+   "building_m2": 119.24,
+   "land_m2": 228.96,
+   "photo": null,
+   "farmland": false,
+   "listing_type": "used",
+   "landmark": "南ウッディタウン駅",
+   "notes": "間取り: 4LDK+S（納戸） | 築年月: 1988年10月 | 沿線・駅: 神戸電鉄公園都市線「南ウッディタウン」徒歩10分",
+   "lat": 34.897599,
+   "lng": 135.186627,
+   "geo_approx": true,
+   "geo_level": "town",
+   "address_level": "full",
+   "maps_query": "兵庫県三田市あかしあ台１",
+   "land_tsubo": 69.3,
+   "total_land_m2": 228.96,
+   "total_land_tsubo": 69.3,
+   "match": false,
+   "near_match": false,
+   "has_extra_land": false,
+   "preferred": false,
+   "preferred_area": null,
+   "first_seen": "2026-10-20",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -14063,7 +13936,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -14102,85 +13975,45 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
-   "id": "suumo-22157929",
+   "id": "suumo-21837693",
    "city": "Sanda",
    "source": "private",
    "source_name": "SUUMO",
-   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_sanda/nc_22157929/",
-   "title": "SUUMO 下深田",
+   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_sanda/nc_21837693/",
+   "title": "SUUMO ゆりのき台２",
    "land_old_house": false,
-   "address": "兵庫県三田市下深田",
+   "address": "兵庫県三田市ゆりのき台２",
    "price_text": "2580万円",
    "price_yen": 25800000,
    "rent": false,
    "status": "",
-   "building_m2": 97.32,
-   "land_m2": 140.84,
+   "building_m2": 174.6,
+   "land_m2": 224.84,
    "photo": null,
    "farmland": false,
    "listing_type": "used",
-   "landmark": "フラワータウン駅",
-   "notes": "間取り: 4LDK | 築年月: 2007年10月 | 沿線・駅: 神戸電鉄公園都市線「フラワータウン」徒歩14分",
-   "lat": 34.887948,
-   "lng": 135.20757799999998,
+   "landmark": "ウッディタウン中央駅",
+   "notes": "間取り: 5LDK+S（納戸） | 築年月: 1994年7月 | 沿線・駅: 神戸電鉄公園都市線「ウッディタウン中央」徒歩15分",
+   "lat": 34.908611,
+   "lng": 135.173509,
    "geo_approx": true,
    "geo_level": "town",
-   "address_level": "town",
-   "maps_query": "兵庫県三田市下深田",
-   "approx_note": "No street address listed — approx: 下深田 (near フラワータウン駅)",
-   "land_tsubo": 42.6,
-   "total_land_m2": 140.84,
-   "total_land_tsubo": 42.6,
-   "match": false,
-   "near_match": false,
-   "has_extra_land": false,
-   "preferred": false,
-   "preferred_area": null,
-   "first_seen": "2026-11-11",
-   "last_seen": "2026-12-13",
-   "new": false
-  },
-  {
-   "id": "suumo-21716579",
-   "city": "Sanda",
-   "source": "private",
-   "source_name": "SUUMO",
-   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_sanda/nc_21716579/",
-   "title": "SUUMO 下深田",
-   "land_old_house": false,
-   "address": "兵庫県三田市下深田",
-   "price_text": "2580万円",
-   "price_yen": 25800000,
-   "rent": false,
-   "status": "",
-   "building_m2": 97.32,
-   "land_m2": 140.84,
-   "photo": null,
-   "farmland": false,
-   "listing_type": "used",
-   "landmark": "フラワータウン駅",
-   "notes": "間取り: 4LDK | 築年月: 2007年10月 | 沿線・駅: 神戸電鉄公園都市線「フラワータウン」徒歩14分",
-   "lat": 34.888068,
-   "lng": 135.20829799999998,
-   "geo_approx": true,
-   "geo_level": "town",
-   "address_level": "town",
-   "maps_query": "兵庫県三田市下深田",
-   "approx_note": "No street address listed — approx: 下深田 (near フラワータウン駅)",
-   "land_tsubo": 42.6,
-   "total_land_m2": 140.84,
-   "total_land_tsubo": 42.6,
+   "address_level": "full",
+   "maps_query": "兵庫県三田市ゆりのき台２",
+   "land_tsubo": 68.0,
+   "total_land_m2": 224.84,
+   "total_land_tsubo": 68.0,
    "match": false,
    "near_match": false,
    "has_extra_land": false,
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -14219,45 +14052,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-30",
-   "last_seen": "2026-12-13",
-   "new": false
-  },
-  {
-   "id": "suumo-21837693",
-   "city": "Sanda",
-   "source": "private",
-   "source_name": "SUUMO",
-   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_sanda/nc_21837693/",
-   "title": "SUUMO ゆりのき台２",
-   "land_old_house": false,
-   "address": "兵庫県三田市ゆりのき台２",
-   "price_text": "2580万円",
-   "price_yen": 25800000,
-   "rent": false,
-   "status": "",
-   "building_m2": 174.6,
-   "land_m2": 224.84,
-   "photo": null,
-   "farmland": false,
-   "listing_type": "used",
-   "landmark": "ウッディタウン中央駅",
-   "notes": "間取り: 5LDK+S（納戸） | 築年月: 1994年7月 | 沿線・駅: 神戸電鉄公園都市線「ウッディタウン中央」徒歩15分",
-   "lat": 34.908611,
-   "lng": 135.173509,
-   "geo_approx": true,
-   "geo_level": "town",
-   "address_level": "full",
-   "maps_query": "兵庫県三田市ゆりのき台２",
-   "land_tsubo": 68.0,
-   "total_land_m2": 224.84,
-   "total_land_tsubo": 68.0,
-   "match": false,
-   "near_match": false,
-   "has_extra_land": false,
-   "preferred": false,
-   "preferred_area": null,
-   "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -14296,7 +14091,46 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
+   "new": false
+  },
+  {
+   "id": "suumo-21716579",
+   "city": "Sanda",
+   "source": "private",
+   "source_name": "SUUMO",
+   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_sanda/nc_21716579/",
+   "title": "SUUMO 下深田",
+   "land_old_house": false,
+   "address": "兵庫県三田市下深田",
+   "price_text": "2580万円",
+   "price_yen": 25800000,
+   "rent": false,
+   "status": "",
+   "building_m2": 97.32,
+   "land_m2": 140.84,
+   "photo": null,
+   "farmland": false,
+   "listing_type": "used",
+   "landmark": "フラワータウン駅",
+   "notes": "間取り: 4LDK | 築年月: 2007年10月 | 沿線・駅: 神戸電鉄公園都市線「フラワータウン」徒歩14分",
+   "lat": 34.888068,
+   "lng": 135.20829799999998,
+   "geo_approx": true,
+   "geo_level": "town",
+   "address_level": "town",
+   "maps_query": "兵庫県三田市下深田",
+   "approx_note": "No street address listed — approx: 下深田 (near フラワータウン駅)",
+   "land_tsubo": 42.6,
+   "total_land_m2": 140.84,
+   "total_land_tsubo": 42.6,
+   "match": false,
+   "near_match": false,
+   "has_extra_land": false,
+   "preferred": false,
+   "preferred_area": null,
+   "first_seen": "2026-10-20",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -14335,7 +14169,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -14373,7 +14207,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -14412,7 +14246,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -14450,7 +14284,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -14489,7 +14323,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -14527,45 +14361,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
-   "new": false
-  },
-  {
-   "id": "suumo-22248664",
-   "city": "Sanda",
-   "source": "private",
-   "source_name": "SUUMO",
-   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_sanda/nc_22248664/",
-   "title": "SUUMO ゆりのき台２",
-   "land_old_house": false,
-   "address": "兵庫県三田市ゆりのき台２",
-   "price_text": "2980万円",
-   "price_yen": 29800000,
-   "rent": false,
-   "status": "",
-   "building_m2": 198.82,
-   "land_m2": 251.87,
-   "photo": null,
-   "farmland": false,
-   "listing_type": "used",
-   "landmark": "ウッディタウン中央駅",
-   "notes": "間取り: 6LDK+S（納戸） | 築年月: 1999年3月 | 沿線・駅: 神戸電鉄公園都市線「ウッディタウン中央」徒歩12分",
-   "lat": 34.907351,
-   "lng": 135.172789,
-   "geo_approx": true,
-   "geo_level": "town",
-   "address_level": "full",
-   "maps_query": "兵庫県三田市ゆりのき台２",
-   "land_tsubo": 76.2,
-   "total_land_m2": 251.87,
-   "total_land_tsubo": 76.2,
-   "match": false,
-   "near_match": false,
-   "has_extra_land": false,
-   "preferred": false,
-   "preferred_area": null,
-   "first_seen": "2026-11-22",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -14604,45 +14400,45 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-29",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
-   "id": "suumo-22041092",
+   "id": "suumo-22248664",
    "city": "Sanda",
    "source": "private",
    "source_name": "SUUMO",
-   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_sanda/nc_22041092/",
-   "title": "SUUMO あかしあ台４",
+   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_sanda/nc_22248664/",
+   "title": "SUUMO ゆりのき台２",
    "land_old_house": false,
-   "address": "兵庫県三田市あかしあ台４",
+   "address": "兵庫県三田市ゆりのき台２",
    "price_text": "2980万円",
    "price_yen": 29800000,
    "rent": false,
    "status": "",
-   "building_m2": 125.32,
-   "land_m2": 220.87,
+   "building_m2": 198.82,
+   "land_m2": 251.87,
    "photo": null,
    "farmland": false,
    "listing_type": "used",
    "landmark": "ウッディタウン中央駅",
-   "notes": "間取り: 4LDK | 築年月: 1991年3月 | 沿線・駅: 神戸電鉄公園都市線「ウッディタウン中央」徒歩10分",
-   "lat": 34.90661,
-   "lng": 135.186981,
+   "notes": "間取り: 6LDK+S（納戸） | 築年月: 1999年3月 | 沿線・駅: 神戸電鉄公園都市線「ウッディタウン中央」徒歩12分",
+   "lat": 34.907351,
+   "lng": 135.172789,
    "geo_approx": true,
    "geo_level": "town",
    "address_level": "full",
-   "maps_query": "兵庫県三田市あかしあ台４",
-   "land_tsubo": 66.8,
-   "total_land_m2": 220.87,
-   "total_land_tsubo": 66.8,
+   "maps_query": "兵庫県三田市ゆりのき台２",
+   "land_tsubo": 76.2,
+   "total_land_m2": 251.87,
+   "total_land_tsubo": 76.2,
    "match": false,
    "near_match": false,
    "has_extra_land": false,
    "preferred": false,
    "preferred_area": null,
-   "first_seen": "2026-10-27",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-11-22",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -14680,7 +14476,45 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
+   "new": false
+  },
+  {
+   "id": "suumo-22041092",
+   "city": "Sanda",
+   "source": "private",
+   "source_name": "SUUMO",
+   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_sanda/nc_22041092/",
+   "title": "SUUMO あかしあ台４",
+   "land_old_house": false,
+   "address": "兵庫県三田市あかしあ台４",
+   "price_text": "2980万円",
+   "price_yen": 29800000,
+   "rent": false,
+   "status": "",
+   "building_m2": 125.32,
+   "land_m2": 220.87,
+   "photo": null,
+   "farmland": false,
+   "listing_type": "used",
+   "landmark": "ウッディタウン中央駅",
+   "notes": "間取り: 4LDK | 築年月: 1991年3月 | 沿線・駅: 神戸電鉄公園都市線「ウッディタウン中央」徒歩10分",
+   "lat": 34.90661,
+   "lng": 135.186981,
+   "geo_approx": true,
+   "geo_level": "town",
+   "address_level": "full",
+   "maps_query": "兵庫県三田市あかしあ台４",
+   "land_tsubo": 66.8,
+   "total_land_m2": 220.87,
+   "total_land_tsubo": 66.8,
+   "match": false,
+   "near_match": false,
+   "has_extra_land": false,
+   "preferred": false,
+   "preferred_area": null,
+   "first_seen": "2026-10-27",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -14718,7 +14552,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -14756,7 +14590,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -14794,7 +14628,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -14832,7 +14666,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -14870,7 +14704,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": true
   },
   {
@@ -14908,7 +14742,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -14947,7 +14781,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-17",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -14985,7 +14819,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -15023,7 +14857,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -15061,7 +14895,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -15099,7 +14933,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-10",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -15137,7 +14971,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -15175,7 +15009,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-22",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -15214,45 +15048,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
-   "new": false
-  },
-  {
-   "id": "suumo-22337034",
-   "city": "Sanda",
-   "source": "private",
-   "source_name": "SUUMO",
-   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_sanda/nc_22337034/",
-   "title": "SUUMO ゆりのき台１",
-   "land_old_house": false,
-   "address": "兵庫県三田市ゆりのき台１",
-   "price_text": "3580万円",
-   "price_yen": 35800000,
-   "rent": false,
-   "status": "",
-   "building_m2": 134.97,
-   "land_m2": 223.2,
-   "photo": null,
-   "farmland": false,
-   "listing_type": "used",
-   "landmark": "ウッディタウン中央駅",
-   "notes": "間取り: 4LDK+S（納戸） | 築年月: 1998年1月 | 沿線・駅: 神戸電鉄公園都市線「ウッディタウン中央」徒歩7分",
-   "lat": 34.910683,
-   "lng": 135.17921,
-   "geo_approx": true,
-   "geo_level": "town",
-   "address_level": "full",
-   "maps_query": "兵庫県三田市ゆりのき台１",
-   "land_tsubo": 67.5,
-   "total_land_m2": 223.2,
-   "total_land_tsubo": 67.5,
-   "match": false,
-   "near_match": false,
-   "has_extra_land": false,
-   "preferred": false,
-   "preferred_area": null,
-   "first_seen": "2026-12-04",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -15290,45 +15086,45 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
-   "id": "suumo-21780920",
+   "id": "suumo-22337034",
    "city": "Sanda",
    "source": "private",
    "source_name": "SUUMO",
-   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_sanda/nc_21780920/",
-   "title": "SUUMO すずかけ台１",
+   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_sanda/nc_22337034/",
+   "title": "SUUMO ゆりのき台１",
    "land_old_house": false,
-   "address": "兵庫県三田市すずかけ台１",
-   "price_text": "3680万円",
-   "price_yen": 36800000,
+   "address": "兵庫県三田市ゆりのき台１",
+   "price_text": "3580万円",
+   "price_yen": 35800000,
    "rent": false,
    "status": "",
-   "building_m2": 153.96,
-   "land_m2": 282.4,
+   "building_m2": 134.97,
+   "land_m2": 223.2,
    "photo": null,
    "farmland": false,
    "listing_type": "used",
-   "landmark": "南ウッディタウン駅",
-   "notes": "間取り: 3LDK+S（納戸） | 築年月: 1990年2月 | 沿線・駅: 神戸電鉄公園都市線「南ウッディタウン」徒歩8分",
-   "lat": 34.901745000000005,
-   "lng": 135.199421,
+   "landmark": "ウッディタウン中央駅",
+   "notes": "間取り: 4LDK | 築年月: 1998年1月 | 沿線・駅: 神戸電鉄公園都市線「ウッディタウン中央」徒歩7分",
+   "lat": 34.910683,
+   "lng": 135.17921,
    "geo_approx": true,
    "geo_level": "town",
    "address_level": "full",
-   "maps_query": "兵庫県三田市すずかけ台１",
-   "land_tsubo": 85.4,
-   "total_land_m2": 282.4,
-   "total_land_tsubo": 85.4,
+   "maps_query": "兵庫県三田市ゆりのき台１",
+   "land_tsubo": 67.5,
+   "total_land_m2": 223.2,
+   "total_land_tsubo": 67.5,
    "match": false,
    "near_match": false,
    "has_extra_land": false,
    "preferred": false,
    "preferred_area": null,
-   "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -15366,7 +15162,45 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
+   "new": false
+  },
+  {
+   "id": "suumo-21780920",
+   "city": "Sanda",
+   "source": "private",
+   "source_name": "SUUMO",
+   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_sanda/nc_21780920/",
+   "title": "SUUMO すずかけ台１",
+   "land_old_house": false,
+   "address": "兵庫県三田市すずかけ台１",
+   "price_text": "3680万円",
+   "price_yen": 36800000,
+   "rent": false,
+   "status": "",
+   "building_m2": 153.96,
+   "land_m2": 282.4,
+   "photo": null,
+   "farmland": false,
+   "listing_type": "used",
+   "landmark": "南ウッディタウン駅",
+   "notes": "間取り: 3LDK+S（納戸） | 築年月: 1990年2月 | 沿線・駅: 神戸電鉄公園都市線「南ウッディタウン」徒歩8分",
+   "lat": 34.901745000000005,
+   "lng": 135.199421,
+   "geo_approx": true,
+   "geo_level": "town",
+   "address_level": "full",
+   "maps_query": "兵庫県三田市すずかけ台１",
+   "land_tsubo": 85.4,
+   "total_land_m2": 282.4,
+   "total_land_tsubo": 85.4,
+   "match": false,
+   "near_match": false,
+   "has_extra_land": false,
+   "preferred": false,
+   "preferred_area": null,
+   "first_seen": "2026-10-20",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -15404,7 +15238,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -15442,7 +15276,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-02",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -15480,7 +15314,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-12-02",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -15518,7 +15352,45 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
+   "new": false
+  },
+  {
+   "id": "suumo-22408733",
+   "city": "Sanda",
+   "source": "private",
+   "source_name": "SUUMO",
+   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_sanda/nc_22408733/",
+   "title": "SUUMO 学園８",
+   "land_old_house": false,
+   "address": "兵庫県三田市学園８",
+   "price_text": "3860万円",
+   "price_yen": 38600000,
+   "rent": false,
+   "status": "",
+   "building_m2": 88.21,
+   "land_m2": 338.65,
+   "photo": null,
+   "farmland": false,
+   "listing_type": "used",
+   "landmark": "新三田駅",
+   "notes": "間取り: 3LDK | 築年月: 2017年1月 | 沿線・駅: ＪＲ福知山線「新三田」バス28分停歩5分",
+   "lat": 34.902476,
+   "lng": 135.158222,
+   "geo_approx": true,
+   "geo_level": "town",
+   "address_level": "full",
+   "maps_query": "兵庫県三田市学園８",
+   "land_tsubo": 102.4,
+   "total_land_m2": 338.65,
+   "total_land_tsubo": 102.4,
+   "match": false,
+   "near_match": false,
+   "has_extra_land": false,
+   "preferred": false,
+   "preferred_area": null,
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-14",
    "new": true
   },
   {
@@ -15556,7 +15428,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-26",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -15594,7 +15466,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -15632,7 +15504,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -15670,7 +15542,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -15708,7 +15580,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -15746,7 +15618,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-12",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -15784,7 +15656,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -15822,45 +15694,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
-   "new": false
-  },
-  {
-   "id": "suumo-21630324",
-   "city": "Sanda",
-   "source": "private",
-   "source_name": "SUUMO",
-   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_sanda/nc_21630324/",
-   "title": "SUUMO けやき台５",
-   "land_old_house": false,
-   "address": "兵庫県三田市けやき台５",
-   "price_text": "4580万円",
-   "price_yen": 45800000,
-   "rent": false,
-   "status": "",
-   "building_m2": 137.9,
-   "land_m2": 208.46,
-   "photo": null,
-   "farmland": false,
-   "listing_type": "used",
-   "landmark": "ウッディタウン中央駅",
-   "notes": "間取り: 5LDKK+S（納戸） | 築年月: 2013年3月 | 沿線・駅: 神戸電鉄公園都市線「ウッディタウン中央」徒歩10分",
-   "lat": 34.910845,
-   "lng": 135.187387,
-   "geo_approx": true,
-   "geo_level": "town",
-   "address_level": "full",
-   "maps_query": "兵庫県三田市けやき台５",
-   "land_tsubo": 63.1,
-   "total_land_m2": 208.46,
-   "total_land_tsubo": 63.1,
-   "match": false,
-   "near_match": false,
-   "has_extra_land": false,
-   "preferred": false,
-   "preferred_area": null,
-   "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -15898,7 +15732,45 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
+   "new": false
+  },
+  {
+   "id": "suumo-22019490",
+   "city": "Sanda",
+   "source": "private",
+   "source_name": "SUUMO",
+   "source_url": "https://suumo.jp/chukoikkodate/hyogo/sc_sanda/nc_22019490/",
+   "title": "SUUMO ゆりのき台５",
+   "land_old_house": false,
+   "address": "兵庫県三田市ゆりのき台５",
+   "price_text": "4780万円",
+   "price_yen": 47800000,
+   "rent": false,
+   "status": "",
+   "building_m2": 134.55,
+   "land_m2": 189.49,
+   "photo": null,
+   "farmland": false,
+   "listing_type": "used",
+   "landmark": "ウッディタウン中央駅",
+   "notes": "間取り: 4LDK | 築年月: 2010年9月 | 沿線・駅: 神戸電鉄公園都市線「ウッディタウン中央」徒歩13分",
+   "lat": 34.914977,
+   "lng": 135.182801,
+   "geo_approx": true,
+   "geo_level": "town",
+   "address_level": "full",
+   "maps_query": "兵庫県三田市ゆりのき台５",
+   "land_tsubo": 57.3,
+   "total_land_m2": 189.49,
+   "total_land_tsubo": 57.3,
+   "match": false,
+   "near_match": false,
+   "has_extra_land": false,
+   "preferred": false,
+   "preferred_area": null,
+   "first_seen": "2026-10-25",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -15936,7 +15808,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -15975,7 +15847,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -16014,7 +15886,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-08",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -16053,7 +15925,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -16091,7 +15963,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -16129,7 +16001,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-20",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -16167,7 +16039,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -16205,7 +16077,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   },
   {
@@ -16243,7 +16115,7 @@
    "preferred": false,
    "preferred_area": null,
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
+   "last_seen": "2026-12-14",
    "new": false
   }
  ],
@@ -16275,6 +16147,13 @@
    "last_seen": "2026-10-22",
    "title": "恵那市 No.996 大井町",
    "removed": "2026-10-23"
+  },
+  {
+   "id": "ena-977",
+   "first_seen": "2026-10-17",
+   "last_seen": "2026-12-13",
+   "title": "恵那市 No.977 山岡町",
+   "removed": "2026-12-14"
   },
   {
    "id": "ena-986",
@@ -16480,6 +16359,13 @@
    "removed": "2026-11-06"
   },
   {
+   "id": "suumo-20754693",
+   "first_seen": "2026-10-19",
+   "last_seen": "2026-12-13",
+   "title": "SUUMO 城山台２",
+   "removed": "2026-12-14"
+  },
+  {
    "id": "suumo-21853165",
    "first_seen": "2026-10-19",
    "last_seen": "2026-11-12",
@@ -16646,6 +16532,13 @@
    "last_seen": "2026-11-07",
    "title": "SUUMO 藍本",
    "removed": "2026-11-08"
+  },
+  {
+   "id": "suumo-21789294",
+   "first_seen": "2026-10-20",
+   "last_seen": "2026-12-13",
+   "title": "SUUMO 大原",
+   "removed": "2026-12-14"
   },
   {
    "id": "suumo-20386582",
@@ -17143,6 +17036,13 @@
    "last_seen": "2026-12-04",
    "title": "SUUMO 志手原",
    "removed": "2026-12-05"
+  },
+  {
+   "id": "suumo-22157929",
+   "first_seen": "2026-11-11",
+   "last_seen": "2026-12-13",
+   "title": "SUUMO 下深田",
+   "removed": "2026-12-14"
   },
   {
    "id": "suumo-22161152",
